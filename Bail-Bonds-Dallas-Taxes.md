@@ -1,0 +1,1 @@
+To regain your freedom and restore normalcy quickly, call our Dallas TX bail bond company. Licensed bail bond agents specialize in getting you fast release from all jails in Dallas and Tarrant County. https://southernbailbonds.com/
